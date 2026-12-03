@@ -1,3 +1,5 @@
+<img src="https://github.com/tcsresearch/BootConfigTool/blob/main/BootConfigTool_Logo.jpg">
+
 # BootConfigTool
 Easily change boot mode on Fedora via commandline.
 
