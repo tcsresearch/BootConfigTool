@@ -4,6 +4,12 @@
 Easily change boot mode on Fedora via commandline.
 
 <hr>
+<h3>Project Status</h3>
+<p>
+  <!-- SHELLCHECK_COMPLIANCE_START --> <strong>Shellcheck Date Of Compliance:</strong> Pending Execution <!-- SHELLCHECK_COMPLIANCE_END -->
+</p>
+
+<hr>
 
 <p> <h4> ShellCheck Compliance </h4>
   :white_check_mark: This code was verified as ShellCheck compliant as of 05/31/2026. <br>
